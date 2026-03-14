@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Métadonnées SEO essentielles -->
+  <title>La confiance à l’ère de l’IA | CTM Blog</title>
+  <meta name="description" content="De la fidélité à soi à la collaboration lucide avec les outils intelligents et les humanoïdes de demain. Une analyse du Professeur Abderrahman El Hisse pour le Club Tiriens Maroc.">
+  <meta name="keywords" content="confiance, intelligence artificielle, IA, humanoïdes, discernement, éthique, CTM, Club Tiriens Maroc, blog, autonomie, futur">
+  <meta name="author" content="Prof. Abderrahman El Hisse">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph pour les réseaux sociaux (partage optimisé) -->
+  <meta property="og:title" content="La confiance à l’ère de l’IA">
+  <meta property="og:description" content="De la fidélité à soi à la collaboration lucide avec les outils intelligents et les humanoïdes de demain.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://clprepas.com/Blog/ctm-confiance-ia">
+  <meta property="og:site_name" content="CTM - Club Tiriens Maroc">
+  <meta property="article:published_time" content="2026-03-01">
+  <meta property="article:author" content="Prof. Abderrahman El Hisse">
+
+  <!-- Bootstrap 5.3 CDN (CSS) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <!-- Icônes Bootstrap (optionnel mais utile) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Police moderne (Google Fonts : Inter) pour une lecture agréable -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..700&display=swap" rel="stylesheet">
+
+  <!-- Styles personnalisés (palette claire et contrastée) -->
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f9fbfd;  /* fond très léger */
+      color: #1a2b3c;              /* texte principal sombre */
+      line-height: 1.6;
+    }
+    h1, h2, h3, h4 {
+      font-weight: 600;
+      color: #0b2b40;               /* titre principal foncé */
+      letter-spacing: -0.02em;
+    }
+    h1 {
+      font-size: 2.5rem;
+      border-left: 6px solid #2b6f9b;  /* touche de couleur (bleu contrasté) */
+      padding-left: 1rem;
+    }
+    h2 {
+      font-size: 2rem;
+      margin-top: 2.5rem;
+      margin-bottom: 1.5rem;
+      border-bottom: 2px solid #cbd5e0;
+      padding-bottom: 0.5rem;
+    }
+    h3 {
+      font-size: 1.5rem;
+      margin-top: 1.8rem;
+      color: #2b4f6e;
+    }
+    .lead {
+      font-size: 1.25rem;
+      font-weight: 400;
+      color: #2d4e6e;
+      background: #e9f0f7;
+      padding: 1.2rem 1.8rem;
+      border-radius: 20px;
+    }
+    .table {
+      background-color: white;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.02);
+    }
+    .table thead {
+      background-color: #1f3a4b;
+      color: white;
+      font-weight: 600;
+    }
+    .table th, .table td {
+      padding: 1rem;
+      vertical-align: middle;
+    }
+    blockquote {
+      background: #f0f5fa;
+      border-left: 5px solid #2b6f9b;
+      padding: 1.5rem 2rem;
+      border-radius: 0 20px 20px 0;
+      font-style: italic;
+      margin: 2rem 0;
+      color: #173247;
+    }
+    .card-highlight {
+      border: none;
+      border-radius: 28px;
+      background: white;
+      box-shadow: 0 12px 30px rgba(0, 40, 70, 0.05);
+      transition: transform 0.2s;
+    }
+    .card-highlight:hover {
+      transform: scale(1.01);
+    }
+    .btn-ctm {
+      background-color: #2b6f9b;
+      color: white;
+      border-radius: 60px;
+      padding: 0.6rem 2rem;
+      font-weight: 500;
+      border: none;
+      transition: 0.2s;
+    }
+    .btn-ctm:hover {
+      background-color: #1f4f70;
+      color: white;
+    }
+    .footer {
+      background-color: #1e2e3f;
+      color: #d0e0ee;
+      padding: 3rem 0 2rem;
+      margin-top: 4rem;
+      border-radius: 40px 40px 0 0;
+    }
+    .footer a {
+      color: #b4d4f0;
+      text-decoration: none;
+    }
+    .footer a:hover {
+      color: white;
+      text-decoration: underline;
+    }
+    .badge-ctm {
+      background-color: #e5f0f9;
+      color: #124263;
+      font-weight: 500;
+      padding: 0.5rem 1.2rem;
+      border-radius: 60px;
+    }
+    .logo-placeholder {
+      font-size: 2rem;
+      font-weight: 700;
+      background: linear-gradient(145deg, #124263, #2b6f9b);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    hr {
+      opacity: 0.25;
+      margin: 2.5rem 0;
+    }
+    .section-intro {
+      background: white;
+      border-radius: 30px;
+      padding: 2rem;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navigation simple (cohérente avec blog) -->
+<nav class="navbar navbar-expand-lg bg-white py-3 shadow-sm">
+  <div class="container">
+    <!-- Logo CTM (placeholders visuels, à remplacer par image réelle si disponible) -->
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <span class="logo-placeholder me-2">CTM</span>
+      <span class="badge-ctm">Club Tiriens Maroc</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="#">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="#">Blog</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">À propos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Contenu principal -->
+<main class="container my-5">
+  <!-- En-tête de l'article -->
+  <div class="mb-5">
+    <span class="badge bg-light text-dark mb-3"><i class="bi bi-calendar3 me-1"></i> Mars 2026 · Prof. Abderrahman El Hisse</span>
+    <h1 class="display-4 fw-bold">La confiance à l’ère de l’IA</h1>
+    <p class="lead fs-3 fw-light">La paix durable ne se décrète pas. Elle se construit d'abord dans la conscience.</p>
+  </div>
+
+  <!-- Introduction (reprise du document) -->
+  <section class="section-intro mb-5">
+    <p class="fs-5"><strong>La confiance n'est plus seulement une question de psychologie personnelle. Elle devient un enjeu de civilisation.</strong> Pendant longtemps, nous avons surtout parlé de confiance en soi. Puis nous avons découvert qu'il fallait aller plus loin et apprendre à nous faire confiance. Aujourd'hui, l'essor de l'intelligence artificielle oblige à ouvrir un troisième champ : apprendre à faire confiance aux outils intelligents sans leur abandonner la direction de notre vie.</p>
+    <p>Le texte de base qui nourrit ce dossier montre clairement que la confiance véritable ne se réduit ni à la certitude, ni à l'image, ni à la réussite extérieure. Il affirme que la confiance profonde grandit dans la vérité, l'expérience, l'acceptation de l'erreur et la fidélité à soi. C'est précisément ce socle qui permet d'aborder l'IA avec maturité.</p>
+    <p class="mb-0"><strong>L'enjeu n'est donc pas de choisir entre confiance humaine et confiance technologique. L'enjeu est de construire un ordre juste : d'abord la conscience, ensuite le discernement, puis l'usage intelligent des outils.</strong></p>
+  </section>
+
+  <!-- 1. Repartir du bon centre -->
+  <section>
+    <h2>1. Repartir du bon centre : la confiance n'est pas la certitude</h2>
+    <p>L'erreur la plus fréquente consiste à croire que la confiance apparaît quand tout devient clair, garanti et sécurisé. En réalité, la confiance commence souvent là où la garantie s'arrête. On ne se fait pas confiance parce que l'on sait tout. On se fait confiance parce que l'on accepte d'avancer avec lucidité, même dans l'incomplet.</p>
+    <ul class="list-unstyled ps-3">
+      <li class="mb-2"><i class="bi bi-dot text-primary fs-3"></i> <strong>Avoir confiance en soi</strong> renvoie d'abord à la perception de ses capacités.</li>
+      <li class="mb-2"><i class="bi bi-dot text-primary fs-3"></i> <strong>Se faire confiance</strong> renvoie à la relation vivante que l'on entretient avec soi-même au moment de choisir et d'agir.</li>
+      <li class="mb-2"><i class="bi bi-dot text-primary fs-3"></i> La confiance authentique accepte le doute sans lui donner le pouvoir de gouverner.</li>
+      <li class="mb-2"><i class="bi bi-dot text-primary fs-3"></i> La confiance grandit davantage dans la cohérence que dans l'apparence.</li>
+    </ul>
+  </section>
+
+  <!-- 2. De la confiance intérieure à la confiance instrumentale -->
+  <section>
+    <h2>2. De la confiance intérieure à la confiance instrumentale</h2>
+    <p>Avec l'IA, une nouvelle question apparaît : peut-on faire confiance à une machine ? La réponse mérite d'être précise. On ne fait pas confiance à un outil intelligent comme on fait confiance à une personne. On fait confiance à un outil selon sa fonction, ses limites, sa traçabilité et sa cohérence avec notre intention.</p>
+    <p>Autrement dit, la confiance dans l'IA est une confiance instrumentale, calibrée et vérifiée. Elle n'a de sens que si l'humain garde la responsabilité du cadre, de la finalité et de la décision.</p>
+
+    <!-- Tableau comparatif (format Bootstrap) -->
+    <div class="table-responsive my-4">
+      <table class="table table-bordered align-middle">
+        <thead>
+          <tr>
+            <th>Forme de confiance</th>
+            <th>Ce qu'elle vise</th>
+            <th>Risque si elle est mal comprise</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Avoir confiance en soi</td>
+            <td>Croire en ses capacités</td>
+            <td>Tomber si le résultat faiblit</td>
+          </tr>
+          <tr>
+            <td>Se faire confiance</td>
+            <td>Se fier à son discernement</td>
+            <td>Confondre intuition et impulsion</td>
+          </tr>
+          <tr>
+            <td>Faire confiance à l'IA</td>
+            <td>Utiliser un appui intelligent</td>
+            <td>Déléguer le jugement à la machine</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 3. Ce que la confiance dans l'IA peut changer -->
+  <section>
+    <h2>3. Ce que la confiance dans l'IA peut changer dans la vie humaine</h2>
+    <p>Lorsque l'IA est utilisée avec justesse, elle ne remplace pas l'humain. Elle augmente certaines capacités humaines. Elle peut alléger la charge cognitive, accélérer la recherche, soutenir l'apprentissage, aider à structurer les idées, générer des variantes et ouvrir des pistes auxquelles l'on n'aurait pas pensé seul.</p>
+    <div class="row g-4 mt-2">
+      <div class="col-md-6">
+        <div class="card card-highlight p-4 h-100">
+          <i class="bi bi-mortarboard fs-1 text-primary mb-3"></i>
+          <h4>Éducation</h4>
+          <p>transformer la révision, la reformulation, l'entraînement et la personnalisation des parcours.</p>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card card-highlight p-4 h-100">
+          <i class="bi bi-briefcase fs-1 text-primary mb-3"></i>
+          <h4>Travail</h4>
+          <p>réduire le temps sur les tâches répétitives, libérer de l'énergie pour la stratégie, la pédagogie, la création.</p>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card card-highlight p-4 h-100">
+          <i class="bi bi-pencil-square fs-1 text-primary mb-3"></i>
+          <h4>Création de contenu</h4>
+          <p>passer plus vite de l'idée brute au texte structuré, au visuel ou au plan d'action.</p>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card card-highlight p-4 h-100">
+          <i class="bi bi-house fs-1 text-primary mb-3"></i>
+          <h4>Vie quotidienne</h4>
+          <p>assistant d'organisation, de synthèse et de clarification.</p>
+        </div>
+      </div>
+    </div>
+    <p class="mt-4">Mais cette puissance n'est bénéfique que si elle renforce l'autonomie humaine. Si l'outil affaiblit l'effort de pensée, la responsabilité ou la capacité de vérification, alors il produit l'effet inverse.</p>
+  </section>
+
+  <!-- 4. Erreurs à éviter -->
+  <section>
+    <h2>4. Les erreurs à éviter dans la confiance envers l'IA</h2>
+    <div class="row row-cols-2 row-cols-md-3 g-3">
+      <div class="col"><span class="badge bg-white text-dark p-3 border w-100"><i class="bi bi-x-circle-fill text-danger me-2"></i>Rapidité = vérité</span></div>
+      <div class="col"><span class="badge bg-white text-dark p-3 border w-100"><i class="bi bi-x-circle-fill text-danger me-2"></i>Fluide = juste</span></div>
+      <div class="col"><span class="badge bg-white text-dark p-3 border w-100"><i class="bi bi-x-circle-fill text-danger me-2"></i>Réflexion remplacée</span></div>
+      <div class="col"><span class="badge bg-white text-dark p-3 border w-100"><i class="bi bi-x-circle-fill text-danger me-2"></i>L'outil décide</span></div>
+      <div class="col"><span class="badge bg-white text-dark p-3 border w-100"><i class="bi bi-x-circle-fill text-danger me-2"></i>Validation émotionnelle</span></div>
+      <div class="col"><span class="badge bg-white text-dark p-3 border w-100"><i class="bi bi-x-circle-fill text-danger me-2"></i>Oublier de vérifier</span></div>
+    </div>
+    <p class="mt-4">La bonne attitude n'est ni la fascination naïve ni le rejet défensif. La bonne attitude est une confiance lucide. Elle repose sur trois gestes simples : questionner, vérifier, ajuster.</p>
+  </section>
+
+  <!-- 5. Règle de maturité -->
+  <section>
+    <h2>5. Une règle de maturité : plus l'outil est puissant, plus l'humain doit être clair</h2>
+    <p>La montée en puissance de l'IA révèle une vérité profonde : un outil très capable ne compense pas un humain confus. Il amplifie souvent ce qui lui est donné. Si la demande est vague, l'effet sera flou. Si l'intention est faible, le résultat sera dispersé. Si le jugement manque, l'utilisateur risque de subir ce qu'il devrait piloter.</p>
+    <p><strong>Quatre clarifications préalables :</strong></p>
+    <ol class="list-group list-group-numbered">
+      <li class="list-group-item border-0 bg-transparent">Clarifier l'objectif : pourquoi utiliser cet outil ici et maintenant ?</li>
+      <li class="list-group-item border-0 bg-transparent">Clarifier le niveau de risque : simple brouillon, décision importante, information sensible ou choix stratégique ?</li>
+      <li class="list-group-item border-0 bg-transparent">Clarifier le rôle de l'humain : auteur, vérificateur, arbitre, responsable final.</li>
+      <li class="list-group-item border-0 bg-transparent">Clarifier les critères de qualité : exactitude, cohérence, style, utilité, sécurité.</li>
+    </ol>
+  </section>
+
+  <!-- 6. Applications concrètes -->
+  <section>
+    <h2>6. Applications concrètes pour les personnes, les équipes et l'éducation</h2>
+    <div class="accordion" id="accordionApplications">
+      <div class="accordion-item">
+        <h3 class="accordion-header" id="headingOne"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">6.1 Pour une personne</button></h3>
+        <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionApplications">
+          <div class="accordion-body">
+            <ul>
+              <li>Utiliser l'IA pour structurer ses idées sans lui céder sa voix.</li>
+              <li>S'en servir pour explorer des options sans confondre suggestion et décision.</li>
+              <li>Vérifier les informations importantes avant de les adopter.</li>
+              <li>Tenir un carnet de ce que l'outil a réellement amélioré dans la journée.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h3 class="accordion-header" id="headingTwo"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">6.2 Pour une équipe</button></h3>
+        <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionApplications">
+          <div class="accordion-body">
+            <ul>
+              <li>Définir les usages permis, à vérifier, interdits.</li>
+              <li>Distinguer tâches de soutien et de responsabilité.</li>
+              <li>Évaluer gains de temps, risques de dépendance et baisse de vigilance.</li>
+              <li>Former à poser de bonnes questions et lire avec esprit critique.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h3 class="accordion-header" id="headingThree"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree">6.3 Pour l'éducation et le coaching</button></h3>
+        <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionApplications">
+          <div class="accordion-body">
+            <ul>
+              <li>Apprendre à demander, comparer, reformuler, vérifier.</li>
+              <li>Faire de l'IA un partenaire d'entraînement, non un remplaçant.</li>
+              <li>Qualité de la réponse dépend de la qualité de la pensée qui précède.</li>
+              <li>Un outil puissant n'exonère jamais l'élève de comprendre.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Confiance entre humains et humanoïdes -->
+  <section>
+    <h2>7. Que deviendra la confiance entre humains et humanoïdes ?</h2>
+    <p>Lorsque les systèmes deviendront plus incarnés, plus autonomes, plus expressifs, la confiance changera de nature. Nous parlerons d'entités techniques dans l'espace social, domestique, éducatif et professionnel.</p>
+    <p>La confiance entre humains et humanoïdes devra être fondée sur la lisibilité des rôles, la transparence des limites et la primauté de la dignité humaine.</p>
+    <div class="table-responsive">
+      <table class="table table-striped">
+        <thead>
+          <tr><th>Principe</th><th>Pourquoi il compte</th><th>Application concrète</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Identité claire</td><td>Savoir si l'on interagit avec un humain ou un système</td><td>Signalement explicite du statut de l'agent</td></tr>
+          <tr><td>Traçabilité</td><td>Comprendre d'où vient l'action ou la recommandation</td><td>Journal d'actions et justification accessible</td></tr>
+          <tr><td>Limites déclarées</td><td>Éviter la fausse toute-puissance</td><td>Affichage des zones d'incertitude</td></tr>
+          <tr><td>Responsabilité humaine</td><td>Préserver le cadre éthique et juridique</td><td>Validation humaine pour les décisions sensibles</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>La vraie question : <em>« L'humain sait-il encore rester le centre moral, relationnel et décisionnel de la coopération ? »</em></p>
+  </section>
+
+  <!-- 8 & 9 : Bénéfices et dangers (condensés) -->
+  <section>
+    <h2>8. Bénéfices d'une confiance bien construite</h2>
+    <ul class="list-inline">
+      <li class="list-inline-item badge bg-success text-white p-2 m-1">Autonomie intellectuelle</li>
+      <li class="list-inline-item badge bg-success text-white p-2 m-1">Accélération sans perte de sens</li>
+      <li class="list-inline-item badge bg-success text-white p-2 m-1">Explorer, comparer, décider</li>
+      <li class="list-inline-item badge bg-success text-white p-2 m-1">Coopération fluide</li>
+      <li class="list-inline-item badge bg-success text-white p-2 m-1">Redéfinition positive du travail</li>
+    </ul>
+    <h2 class="mt-4">9. Dangers d'une confiance mal construite</h2>
+    <ul class="list-inline">
+      <li class="list-inline-item badge bg-danger text-white p-2 m-1">Dépendance cognitive</li>
+      <li class="list-inline-item badge bg-danger text-white p-2 m-1">Déresponsabilisation</li>
+      <li class="list-inline-item badge bg-danger text-white p-2 m-1">Confusion relationnelle</li>
+      <li class="list-inline-item badge bg-danger text-white p-2 m-1">Baisse de vigilance</li>
+      <li class="list-inline-item badge bg-danger text-white p-2 m-1">Érosion confiance en soi</li>
+    </ul>
+  </section>
+
+  <!-- 10. Ligne de conduite CTM -->
+  <section class="bg-white p-5 rounded-4 my-5 border">
+    <h2>10. Une ligne de conduite simple pour le blog CTM</h2>
+    <p class="fw-bold fs-4">« Ne remettez pas votre conscience à la machine. Utilisez la machine pour mieux servir votre conscience. »</p>
+    <p>La vraie confiance commence en soi, se consolide dans l'expérience, puis s'étend vers les outils sans jamais renoncer au discernement. L'IA ne doit pas devenir une autorité de remplacement. Elle doit devenir un levier d'élévation, de méthode, de clarté et d'autonomie.</p>
+  </section>
+
+  <!-- 11. Applications éditoriales -->
+  <section>
+    <h2>11. Applications éditoriales immédiates pour une page CTM</h2>
+    <ul>
+      <li>Montrer que la confiance en l'IA doit partir d'une confiance juste en soi.</li>
+      <li>Expliquer que l'outil n'a de valeur que s'il développe l'autonomie plutôt que la passivité.</li>
+      <li>Distinguer confiance technique, relationnelle et morale.</li>
+      <li>Poser la question du futur : comment cohabiter lucidement avec des humanoïdes ?</li>
+      <li>Inviter le lecteur à vérifier ce qu'il délègue et ce qu'il doit garder sous sa responsabilité.</li>
+    </ul>
+  </section>
+
+  <!-- Conclusion -->
+  <section>
+    <h2>Conclusion</h2>
+    <p>Nous entrons dans une époque où la confiance devient un art de discernement à plusieurs étages. Il faut d'abord sortir de la confusion ancienne qui a réduit la confiance à l'assurance, à la performance ou à l'image. Il faut ensuite retrouver le noyau vivant de la confiance : se faire confiance, c'est rester fidèle à soi dans l'incertitude, l'apprentissage et l'action.</p>
+    <p>À partir de ce centre, l'IA peut être accueillie non comme un maître ni comme une menace absolue, mais comme un outil puissant à gouverner. Ce n'est pas la machine qui doit devenir plus humaine que l'humain. C'est l'humain qui doit devenir plus clair, plus responsable et plus conscient dans sa manière d'utiliser la machine.</p>
+    <p>Le futur entre humains et humanoïdes ne sera pas d'abord un problème technique. Ce sera un problème de cadre, de sens, de limites et de hiérarchie des responsabilités. La confiance de demain sera saine si elle reste ordonnée : l'outil assiste, l'humain décide, la conscience oriente.</p>
+  </section>
+
+  <!-- Annexe : grille personnelle -->
+  <section class="mt-5">
+    <h2>Annexe : grille personnelle de vérification</h2>
+    <p>Avant d'utiliser une IA pour un travail important, posez-vous ces six questions.</p>
+    <div class="table-responsive">
+      <table class="table table-hover">
+        <thead>
+          <tr><th>Question</th><th>Réponse à formuler</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Pourquoi j'utilise cet outil ici ?</td><td>Clarifier l'objectif réel</td></tr>
+          <tr><td>Qu'est-ce que je garde sous ma responsabilité ?</td><td>Nommer la décision humaine finale</td></tr>
+          <tr><td>Quel niveau de vérification est nécessaire ?</td><td>Faible, moyen ou élevé</td></tr>
+          <tr><td>Qu'est-ce que l'outil m'aide à faire ?</td><td>Synthèse, plan, reformulation</td></tr>
+          <tr><td>Qu'est-ce que l'outil ne doit pas faire à ma place ?</td><td>Jugement, choix moral, validation finale</td></tr>
+          <tr><td>Que vais-je apprendre grâce à cet usage ?</td><td>Identifier le gain d'autonomie</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<!-- Footer avec liens utiles -->
+<footer class="footer">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-4 mb-4">
+        <span class="logo-placeholder fs-3 text-white">CTM</span>
+        <p class="mt-3 small">Club Tiriens Maroc<br>Partager, apprendre, grandir ensemble.</p>
+      </div>
+      <div class="col-md-2 mb-4">
+        <h5 class="text-white">Explorer</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="small">Accueil</a></li>
+          <li><a href="#" class="small">Blog</a></li>
+          <li><a href="#" class="small">Événements</a></li>
+        </ul>
+      </div>
+      <div class="col-md-2 mb-4">
+        <h5 class="text-white">Ressources</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="small">Confiance & IA</a></li>
+          <li><a href="#" class="small">Boîte à outils</a></li>
+          <li><a href="#" class="small">Glossaire</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4 mb-4">
+        <h5 class="text-white">Restons connectés</h5>
+        <p class="small">Suivez nos actualités et réflexions.</p>
+        <a href="#" class="btn btn-outline-light btn-sm me-2"><i class="bi bi-linkedin"></i></a>
+        <a href="#" class="btn btn-outline-light btn-sm me-2"><i class="bi bi-twitter-x"></i></a>
+        <a href="#" class="btn btn-outline-light btn-sm"><i class="bi bi-envelope"></i></a>
+      </div>
+    </div>
+    <hr class="bg-white opacity-25">
+    <div class="text-center small">
+      © 2026 Club Tiriens Maroc — Tous droits réservés. | <a href="#">Mentions légales</a> | <a href="#">Privacy</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Bootstrap JS (pour toggles, accordéon, etc.) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
